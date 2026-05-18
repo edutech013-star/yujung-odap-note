@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --ivory: #FFFFF0;
+  --ivory-dark: #F5F5DC;
+  --hamster-brown: #C8860A;
+  --hamster-light: #E8A020;
+}
+
+body {
+  background-color: var(--ivory);
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+.hamster-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #E8A020;
+  border: 3px solid #C8860A;
+  border-radius: 50% 50% 45% 45%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  overflow: visible;
+}
+
+.hamster-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+
+.hamster-btn:active {
+  transform: scale(0.97);
+}
+
+.ear-left, .ear-right {
+  position: absolute;
+  width: 20px;
+  height: 18px;
+  background: #E8A020;
+  border: 3px solid #C8860A;
+  border-radius: 50% 50% 0 0;
+  top: -16px;
+}
+.ear-left { left: 8px; transform: rotate(-10deg); }
+.ear-right { right: 8px; transform: rotate(10deg); }
+
+.eye-left, .eye-right {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  background: #2C1810;
+  border-radius: 50%;
+  top: 28%;
+}
+.eye-left { left: 22%; }
+.eye-right { right: 22%; }
+
+.nose {
+  position: absolute;
+  width: 8px;
+  height: 5px;
+  background: #FF8FA3;
+  border-radius: 50%;
+  top: 48%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.cheek-left, .cheek-right {
+  position: absolute;
+  width: 14px;
+  height: 9px;
+  background: rgba(255, 150, 150, 0.5);
+  border-radius: 50%;
+  top: 50%;
+}
+.cheek-left { left: 10%; }
+.cheek-right { right: 10%; }
